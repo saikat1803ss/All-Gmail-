@@ -1,0 +1,8 @@
+{
+  "name": "All Email Manager",
+  "description": "Professional multi-account email manager with unified inbox, real-time notifications, verification code center, and security alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
